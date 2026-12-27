@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "baki-khata-guard"
+version = "0.1.0"
+description = "Offline audit for a Bangladeshi shop baki (credit) khata: FIFO payment allocation, aging buckets, credit limits, dormant debtors and collection queue."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "baki", "khata", "credit", "ledger", "small-business", "audit"]
+dependencies = []
+
+[project.scripts]
+baki-khata-guard = "baki_khata_guard.cli:main"
+
+[tool.setuptools]
+packages = ["baki_khata_guard"]
