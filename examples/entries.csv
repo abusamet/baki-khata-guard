@@ -1,0 +1,10 @@
+entry_id,customer_id,date,type,amount,memo_no,method,due_date
+E01,C01,2026-11-01,credit,2400,M-101,,
+E02,C01,2026-12-10,credit,1800,M-140,,
+E03,C01,2026-12-15,payment,2400,,bkash,
+E04,C02,2026-09-05,credit,4200,M-060,,
+E05,C02,2026-10-01,payment,1000,,cash,
+E06,C03,2026-12-20,credit,2600,M-155,,
+E07,C04,2026-12-22,credit,1500,M-160,,
+E08,C04,2026-12-24,payment,2000,,nagad,
+E09,C05,2026-08-10,credit,1200,M-020,,

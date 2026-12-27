@@ -1,0 +1,6 @@
+customer_id,name,phone,credit_limit,terms_days,last_promise_date,status
+C01,Rahim Uddin,01711000001,5000,30,,active
+C02,Fatema Begum,+8801811000002,3000,15,2026-12-20,active
+C03,Karim Sheikh,01911000003,2000,30,,active
+C04,Nasrin Akter,01611000004,10000,30,,active
+C05,Old Customer,01511000005,1500,30,,inactive
