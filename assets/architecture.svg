@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="baki-khata-guard architecture">
+<rect width="1200" height="300" fill="#0a1628"/>
+<text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">How it works</text>
+<rect x="40" y="110" width="200" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+<text x="140" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">customers.csv</text>
+<text x="140" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9fd8c9">limit, terms, phone</text>
+<text x="252" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#c9a227">&#8594;</text>
+<rect x="272" y="110" width="200" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+<text x="372" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">entries.csv</text>
+<text x="372" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9fd8c9">credit / payment / return</text>
+<text x="484" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#c9a227">&#8594;</text>
+<rect x="504" y="110" width="200" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+<text x="604" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">FIFO allocation</text>
+<text x="604" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9fd8c9">oldest due settled first</text>
+<text x="716" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#c9a227">&#8594;</text>
+<rect x="736" y="110" width="200" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+<text x="836" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Aging + flags</text>
+<text x="836" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9fd8c9">buckets, dormant, promise</text>
+<text x="948" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#c9a227">&#8594;</text>
+<rect x="968" y="110" width="200" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+<text x="1068" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Collection queue</text>
+<text x="1068" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9fd8c9">EN/BN reminder drafts</text>
+<text x="40" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#9fd8c9">Pure Python standard library. No network, no account, phones masked in every output.</text>
+</svg>
